@@ -1,0 +1,539 @@
+/* =========================================
+   Global Styles
+========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #c3cfe2, #f5f7fa);
+  color: #333;
+  line-height: 1.6;
+}
+
+body {
+  font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2, #ff758c);
+  background-size: 200% 200%;
+  animation: gradientMove 8s ease infinite;
+  color: #333;
+}
+
+/* Animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  top: -100px;
+  left: -100px;
+  background: #6a82fb;
+  filter: blur(120px);
+  opacity: 0.3;
+  z-index: -1;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  right: -100px;
+  background: #fc5c7d;
+  filter: blur(120px);
+  opacity: 0.3;
+  z-index: -1;
+}
+
+/* Background glow effect */
+body::before {
+  content: "";
+  position: fixed;
+  top: -100px;
+  left: -100px;
+  width: 300px;
+  height: 300px;
+  background: #6a82fb;
+  opacity: 0.2;
+  filter: blur(120px);
+  z-index: -1;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  bottom: -100px;
+  right: -100px;
+  width: 300px;
+  height: 300px;
+  background: #fc5c7d;
+  opacity: 0.2;
+  filter: blur(120px);
+  z-index: -1;
+}
+
+/* =========================================
+   Login / Signup Styles
+========================================= */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+}
+
+.login-card {
+  background: #ffffff;
+  padding: 35px 45px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  width: 350px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+  color: #34495e;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border-radius: 12px;
+  border: 1px solid #d1d8e0;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.login-card input:focus {
+  border-color: #6a82fb;
+  box-shadow: 0 0 12px rgba(106, 130, 251, 0.3);
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px 0;
+  border-radius: 18px;
+  border: none;
+  background: linear-gradient(45deg, #6a82fb, #fc5c7d);
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-card button:hover {
+  background: linear-gradient(45deg, #5b6dd1, #e84c79);
+  transform: translateY(-2px);
+}
+
+.toggle-text {
+  margin-top: 18px;
+  color: #6a82fb;
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.toggle-text:hover {
+  text-decoration: underline;
+  color: #3a7ae0;
+}
+
+/* =========================================
+   Journal Page
+========================================= */
+.journal-container {
+  max-width: 960px;
+  margin: 40px auto;
+  padding: 30px 40px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.journal-container:hover {
+  box-shadow: 0 25px 60px rgba(0,0,0,0.15);
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: #2c3e50;
+  font-weight: 800;
+}
+
+.logout-btn {
+  padding: 10px 20px;
+  border-radius: 18px;
+  border: none;
+  background: linear-gradient(135deg, #fc5c7d, #e74c3c);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(231,76,60,0.3);
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(231,76,60,0.5);
+}
+
+/* =========================================
+   Toolbar
+========================================= */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.toolbar select,
+.toolbar input[type="color"],
+.toolbar button {
+  padding: 8px 14px;
+  border-radius: 14px;
+  border: none;
+  background: #f0f4ff;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.05),
+              -4px -4px 10px rgba(255,255,255,0.8);
+  transition: all 0.3s ease;
+}
+
+.toolbar select:hover,
+.toolbar input[type="color"]:hover,
+.toolbar button:hover {
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.1),
+              -6px -6px 12px rgba(255,255,255,0.85);
+}
+
+/* =========================================
+   Text Editor (Neumorphic Style)
+========================================= */
+.text-editor {
+  min-height: 200px;
+  border-radius: 20px;
+  padding: 20px;
+  background: #f0f4ff;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  box-shadow: inset 6px 6px 12px rgba(0,0,0,0.05),
+              inset -6px -6px 12px rgba(255,255,255,0.8);
+  transition: all 0.3s ease;
+}
+
+.text-editor:focus {
+  box-shadow: inset 4px 4px 10px rgba(0,0,0,0.08),
+              inset -4px -4px 10px rgba(255,255,255,0.85);
+}
+
+/* =========================================
+   Mini Cards (Image, Location, PIN)
+========================================= */
+.mini-card {
+  background: #f0f4ff;
+  padding: 14px 18px;
+  margin: 14px 0;
+  border-radius: 18px;
+  box-shadow: 6px 6px 12px rgba(0,0,0,0.06),
+              -6px -6px 12px rgba(255,255,255,0.85);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: all 0.3s ease;
+}
+
+.mini-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 16px rgba(0,0,0,0.1),
+              -8px -8px 16px rgba(255,255,255,0.9);
+}
+
+.mini-card input[type="file"],
+.mini-card input[type="password"] {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 12px;
+  border: 1px solid #d1d8e0;
+  outline: none;
+  font-size: 14px;
+}
+
+.mini-card button {
+  padding: 8px 14px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.mini-card button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(106,130,251,0.3);
+}
+
+.mini-card img {
+  max-width: 120px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.mini-card img:hover {
+  transform: scale(1.05);
+}
+
+/* =========================================
+   Save Button
+========================================= */
+.journal-entry button.save-btn {
+  margin-top: 15px;
+  padding: 12px 24px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(106,130,251,0.3);
+  transition: all 0.3s ease;
+}
+
+.journal-entry button.save-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(106,130,251,0.5);
+}
+
+/* =========================================
+   Entries Section
+========================================= */
+.entries-section {
+  margin-top: 40px;
+}
+
+.entries-section h2 {
+  margin-bottom: 25px;
+  color: #34495e;
+  font-size: 2rem;
+  border-bottom: 3px solid #6a82fb;
+  display: inline-block;
+  padding-bottom: 6px;
+}
+
+.entry {
+  background: #f0f4ff;
+  padding: 20px 24px;
+  margin-bottom: 22px;
+  border-radius: 20px;
+  box-shadow: 6px 6px 15px rgba(0,0,0,0.05),
+              -6px -6px 15px rgba(255,255,255,0.85);
+  transition: all 0.3s ease;
+}
+
+.entry:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 20px rgba(0,0,0,0.08),
+              -8px -8px 20px rgba(255,255,255,0.9);
+}
+
+.entry p {
+  margin: 6px 0;
+  word-wrap: break-word;
+}
+
+.entry small {
+  color: #7f8c8d;
+}
+
+.entry img {
+  max-width: 180px;
+  border-radius: 16px;
+  margin-top: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* =========================================
+   Mood Selector (Stylish Emojis)
+========================================= */
+.mood-selector {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.mood-selector button {
+  font-size: 24px;
+  background: #f0f4ff;
+  border: none;
+  border-radius: 12px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 4px 4px 10px rgba(0,0,0,0.05),
+              -4px -4px 10px rgba(255,255,255,0.85);
+}
+
+.mood-selector button:hover,
+.mood-selector button.active {
+  transform: translateY(-2px) scale(1.1);
+  box-shadow: 6px 6px 15px rgba(0,0,0,0.1),
+              -6px -6px 15px rgba(255,255,255,0.9);
+}
+
+/* =========================================
+   Responsive
+========================================= */
+@media (max-width: 768px) {
+  .toolbar {
+    flex-direction: column;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .mini-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mood-selector {
+    justify-content: center;
+  }
+}
+
+.nav-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.nav-tabs button {
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: none;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-tabs button:active {
+  transform: scale(0.95);
+}
+
+.nav-tabs button:hover {
+  background: #dce4ff;
+  transform: translateY(-2px);
+}
+
+.entry {
+  background: #f0f4ff;
+  padding: 20px 24px;
+  margin-bottom: 22px;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.entry::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  padding: 1px;
+  background: linear-gradient(135deg, #6a82fb, #fc5c7d);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.entry button,
+.folder-box button {
+  display: none;
+}
+
+.entry:hover button,
+.folder-box:hover button {
+  display: inline-block;
+}
+
+.toolbar select,
+.toolbar input[type="color"],
+.toolbar button {
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(6px);
+}
+
+.mini-card {
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(10px);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#6a82fb, #fc5c7d);
+  border-radius: 10px;
+}
+
+.entry button {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #6a82fb;
+  color: white;
+}
+
+.entry button:hover {
+  background: #5a6fd8;
+}
