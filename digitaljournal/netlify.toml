@@ -1,0 +1,8 @@
+[build]
+  publish = "dist"
+  command = "npm run build"
+  node_version = "18"
+
+[dev]
+  command = "npm run dev"
+  port = 5173
